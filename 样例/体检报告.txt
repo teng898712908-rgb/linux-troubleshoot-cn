@@ -1,0 +1,58 @@
+Linux 排障体检报告 v1
+时间（UTC）：2026-01-10T09:00:00Z
+内核：5.15.0-example
+身份：普通用户
+
+## 磁盘空间
+  Filesystem 1024-blocks Used Available Capacity Mounted on
+  /dev/vda1 100000000 96000000 4000000 96% /
+  /dev/vdb1 1000000 100000 900000 10% /srv/example data
+采集状态：完成
+
+## 磁盘 inode
+  Filesystem Inodes IUsed IFree IUse% Mounted on
+  /dev/vda1 100000 90000 10000 90% /
+采集状态：完成
+
+## 内存
+  MemTotal 4096000 kB
+  MemFree 200000 kB
+  MemAvailable 409600 kB
+  SwapTotal 2048000 kB
+  SwapFree 1024000 kB
+采集状态：完成
+
+## 负载
+  loadavg 3.20 2.50 1.30
+  nproc 2
+采集状态：完成
+
+## 监听端口
+说明：普通用户已跳过监听进程详情，仍列出当前网络命名空间可见的端口。
+  Netid State Recv-Q Send-Q Local_Address:Port Peer_Address:Port Process
+  tcp LISTEN 0 128 127.0.0.1:8080 0.0.0.0:*
+采集状态：完成
+
+## 失败的 systemd 服务
+说明：当前无失败服务。
+采集状态：完成
+
+## 近期错误日志
+说明：普通用户已跳过系统错误日志。
+采集状态：跳过
+
+## 大文件 Top10
+扫描目录：/srv/example
+说明：同一文件系统内按文件逻辑字节数排序。其他挂载点可用 --scan-dir 单独查。
+说明：普通用户仅扫描可访问目录，跳过无权遍历的路径。
+  1610612736	/srv/example/part-12.log
+  1476395008	/srv/example/part-11.log
+  1442840576	$'/srv/example/special\nname.log'
+  1342177280	/srv/example/part-10.log
+  1207959552	/srv/example/part-09.log
+  1073741824	/srv/example/part-08.log
+  939524096	/srv/example/part-07.log
+  805306368	/srv/example/part-06.log
+  671088640	/srv/example/part-05.log
+  536870912	/srv/example/part-04.log
+采集状态：完成
